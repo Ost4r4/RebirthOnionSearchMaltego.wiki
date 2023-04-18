@@ -23,3 +23,4 @@ maltego
 ```
 Click on "New Local Transform"
 
+![](https://user-images.githubusercontent.com/128547363/232909799-732589dc-d03d-40b9-a784-f568c75f7efa.png)
