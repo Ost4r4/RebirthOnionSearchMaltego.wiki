@@ -1,3 +1,7 @@
+Example of use :
+
+![](https://user-images.githubusercontent.com/128547363/232911743-2cb50de9-9405-4371-965d-1ea5fab1977e.gif)
+
 Install the necessary libraries
 ```
 pip3 install maltego-trx
