@@ -24,3 +24,23 @@ maltego
 Click on "New Local Transform"
 
 ![](https://user-images.githubusercontent.com/128547363/232909799-732589dc-d03d-40b9-a784-f568c75f7efa.png)
+
+Fill parameters
+
+![](https://user-images.githubusercontent.com/128547363/232910196-2a795d84-2059-4d8e-878c-e4bb2f6416b2.png)
+
+Again
+
+![](https://user-images.githubusercontent.com/128547363/232910355-aa63d594-603a-4108-addb-179a72d9c18a.png)
+
+Deploy a phrase entity of your choice
+
+![](https://user-images.githubusercontent.com/128547363/232910513-dbb034df-e254-461c-a9c8-d57e9888d9f9.png)
+
+Right-click, choose Local transform and launch the transformation
+
+![](https://user-images.githubusercontent.com/128547363/232910717-fd56452d-a6cd-4984-a0e5-41ef86282730.png)
+
+Several minutes or even hours can be necessary, because this script checks if each page still exists. 
+
+GLHF !
