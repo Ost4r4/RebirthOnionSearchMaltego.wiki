@@ -1,6 +1,12 @@
-Example of use :
+# Description
+Maltego plugin for finding .onion links on Tor. It uses three search engines: Ahmia, Gdark, Tormax.
+
+
+## Example of use
 
 ![](https://user-images.githubusercontent.com/128547363/232911743-2cb50de9-9405-4371-965d-1ea5fab1977e.gif)
+
+## Installation
 
 Install the necessary libraries
 ```
