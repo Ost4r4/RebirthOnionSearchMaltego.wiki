@@ -5,6 +5,7 @@ Maltego plugin for finding .onion links on Tor. It uses three search engines: Ah
 ## Example of use
 
 ![](https://user-images.githubusercontent.com/128547363/232911743-2cb50de9-9405-4371-965d-1ea5fab1977e.gif)
+_Load times have been greatly sped up as part of this gif._
 
 ## Installation
 
