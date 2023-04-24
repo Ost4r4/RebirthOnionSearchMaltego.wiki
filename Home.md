@@ -38,11 +38,11 @@ Click on "New Local Transform"
 
 Fill parameters
 
-![](https://user-images.githubusercontent.com/128547363/232910196-2a795d84-2059-4d8e-878c-e4bb2f6416b2.png)
+![](https://user-images.githubusercontent.com/128547363/234114045-5bb9ccf1-ee16-4d9f-986b-8b6da7cb39e2.png)
 
 Again
 
-![](https://user-images.githubusercontent.com/128547363/232910355-aa63d594-603a-4108-addb-179a72d9c18a.png)
+![](https://user-images.githubusercontent.com/128547363/234114460-d5e272ae-54d0-47a1-8b12-53e32f4258f2.png)
 
 Deploy a phrase entity of your choice
 
